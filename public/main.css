@@ -1,0 +1,103 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.hero-section {
+ background: linear-gradient(
+  rgba(32, 160, 135, 0.85),
+  rgba(20, 120, 110, 0.85)
+),
+url("../img/hero_img.jpg");
+
+  background-size: cover;
+  background-position: center;
+}
+
+.home_icon{
+  color: #fd7e14;
+}
+.feature-card {
+  background: #f8f9fa;
+  padding: 30px;
+  border-radius: 15px;
+  margin: 10px;
+  transition: 0.4s;
+}
+
+.feature-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+/* Animations */
+.fade-in {
+  animation: fadeIn 2s;
+}
+
+.slide-up {
+  animation: slideUp 1.5s;
+}
+
+.pulse {
+  animation: pulse 2s infinite;
+}
+
+@keyframes fadeIn {
+  from {opacity: 0;}
+  to {opacity: 1;}
+}
+
+@keyframes slideUp {
+  from {transform: translateY(40px); opacity: 0;}
+  to {transform: translateY(0); opacity: 1;}
+}
+
+@keyframes pulse {
+  0% {transform: scale(1);}
+  50% {transform: scale(1.05);}
+  100% {transform: scale(1);}
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Card images */
+.card-img-top {
+  height: 180px;
+  object-fit: cover;
+  border-top-left-radius: 0.25rem;
+  border-top-right-radius: 0.25rem;
+}
+
+/* Card title */
+.card-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+/* Card price */
+.card-text {
+  font-size: 1.1rem;
+  color: #28a745; /* أخضر متناسق مع الموقع */
+  font-weight: bold;
+}
+
+/* Button hover */
+.btn-success {
+  transition: all 0.5s, transform 0.5s;
+}
+
+.btn-success:hover {
+  background-color: #218838; /* أخضر داكن عند hover */
+  transform: scale(1.05); /* تكبير خفيف */
+}
+
+/* Section title */
+section h2 {
+  font-size: 2rem;
+  color: #155724; /* أخضر غامق */
+  margin-bottom: 1.5rem;
+}
